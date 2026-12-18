@@ -1,10 +1,8 @@
 # Hi, I’m Defne İpek Doğan
 
-I’m a third-year Mathematical Engineering student at Yıldız Technical University in Istanbul. My projects so far include a film analysis tool in C and a hospital database in PostgreSQL.
+I’m a Mathematical Engineering student at Yıldız Technical University with an interest in software development, algorithms and artificial intelligence.
 
-A river-crossing puzzle in my introductory AI course sparked my interest in search algorithms. I especially enjoyed figuring out why our A* heuristic never overestimates the number of crossings left.
-
-Through internships, I want to explore different areas of software development, learn from experienced developers and discover which problems I enjoy solving most.
+I enjoy exploring how mathematical concepts can be applied to computational problems. I’m currently developing my skills in C, SQL and Python through academic and personal projects.
 
 ## Selected projects
 
